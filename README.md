@@ -1,4 +1,4 @@
-<h1 align="center">Joseph - Smokesszz</h1>
+<h1 align="center">Joseph - Smokessz</h1>
 
 ###
 
